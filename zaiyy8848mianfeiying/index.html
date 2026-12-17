@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy8848免费影院_在线影视免费观看_高清影片资源解析</title>
+<meta name="description" content="yy8848免费影院提供在线影视免费观看与高清影片资源解析，涵盖电影、剧集、纪录片与热播榜单，帮助影迷高效发现片单与观影入口。">
+<meta name="keywords" content="yy8848免费影院,在线影视免费观看,高清影片资源解析,电影片单,热播剧集">
+<meta name="author" content="yy8848免费影院">
+<meta name="theme-color" content="#12325b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12325b;
+  --brand-2:#1f5f8b;
+  --accent:#e07a3f;
+  --accent-soft:#f6a76a;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --ink:#16202c;
+  --muted:#5b6b7c;
+  --line:#dbe4ee;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,50,91,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.72;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(224,122,63,.25)}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.2px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(18,50,91,.28);
+}
+.logo span{font-size:.72rem;font-weight:500;color:var(--muted);display:block;line-height:1.2;letter-spacing:0}
+.nav{margin-left:auto}
+.nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink);font-size:.92rem;font-weight:500;
+}
+.nav a:hover,.nav a.is-active{background:#eef4fa;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:0;border-radius:10px;padding:.55rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+/* 主体容器 */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1rem}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%, rgba(31,95,139,.35), transparent 60%),
+    linear-gradient(160deg,#12325b 0%,#1c4a74 52%,#245b86 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(246,167,106,.28),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;
+  align-items:center;padding:3.4rem 1rem 3.6rem;
+  max-width:1200px;margin:0 auto;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.25;margin:0 0 .9rem;
+  letter-spacing:.3px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{color:#dbe8f5;font-size:1.02rem;margin:0 0 1.4rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.2rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,122,63,.35)}
+.btn-primary:hover{background:#cc6a31;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#b9cfe4}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#cfe0ef;margin-top:.7rem}
+
+/* 通用 section */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin:0 0 1.6rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.1rem 0 .55rem;line-height:1.35;color:var(--brand);
+}
+.section-head p{color:var(--muted);margin:0;font-size:.96rem}
+
+/* 卡片网格 */
+.cards{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(18,50,91,.05);
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d7e8}
+.card figure{margin:0;position:relative;overflow:hidden;background:#e8eef5}
+.card figure img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;
+  background:rgba(18,50,91,.86);color:#fff;font-size:.72rem;font-weight:600;
+  padding:.22rem .55rem;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;margin:.1rem 0 .5rem;line-height:1.45;color:var(--brand)}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0 0 .85rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-bottom:.7rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fafd;color:var(--brand);
+  font-size:.82rem;padding:.4rem .7rem;border-radius:9px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.mini-btn:hover{background:#eaf2fa;border-color:#bdd1e3}
+.mini-btn.is-liked{background:#fdeee4;border-color:var(--accent-soft);color:#c05a22}
+.mini-btn.is-saved{background:#e8f5ef;border-color:#a8dcc0;color:#1d7a4f}
+
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;margin-bottom:1.3rem;box-shadow:0 2px 10px rgba(18,50,91,.05);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.93rem;color:var(--ink);background:#f9fbfe;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  border:1px solid var(--line);background:#f7fafd;color:var(--muted);
+  padding:.42rem .8rem;border-radius:999px;font-size:.84rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-count{font-size:.85rem;color:var(--muted);margin-left:auto}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);
+  background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.is-show{display:block}
+
+/* 内容双栏 */
+.two-col{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:0 2px 10px rgba(18,50,91,.05);
+}
+.article h3{margin-top:1.4rem;color:var(--brand);font-size:1.1rem}
+.article h3:first-child{margin-top:0}
+.article p{color:#33424f;font-size:.96rem;margin:.6rem 0}
+.article ul{padding-left:1.2rem;color:#33424f;font-size:.95rem}
+.article li{margin:.35rem 0}
+.article blockquote{
+  margin:1.1rem 0;padding:.9rem 1.1rem;background:#f2f7fc;border-left:4px solid var(--brand-2);
+  border-radius:0 10px 10px 0;color:#2a3d4f;font-size:.94rem;
+}
+.aside{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(18,50,91,.05);
+  position:sticky;top:80px;
+}
+.aside h3{font-size:1rem;color:var(--brand);margin:0 0 .8rem}
+.rank{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.rank li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem}
+.rank .no{
+  flex:0 0 24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  background:#eef4fa;color:var(--brand);font-weight:700;font-size:.8rem;
+}
+.rank li:first-child .no{background:var(--accent);color:#fff}
+.rank a{color:var(--ink)}
+.rank small{display:block;color:var(--muted);font-size:.78rem}
+
+/* 数据条 */
+.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:0 2px 10px rgba(18,50,91,.05);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1rem;box-shadow:0 2px 8px rgba(18,50,91,.04);
+  transition:border-color .18s ease;
+}
+.faq details[open]{border-color:#b9cfe3}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;color:var(--brand);
+  font-size:.97rem;list-style:none;display:flex;gap:.6rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--accent);font-weight:800;font-size:1rem}
+.faq details[open] summary::before{content:"－"}
+.faq details p{margin:0 0 1rem;color:#3a4b5b;font-size:.93rem;padding-left:1.2rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(18,50,91,.35);
+  opacity:0;pointer-events:none;transition:opacity .22s ease, transform .22s ease;z-index:90;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer{
+  background:#0e2644;color:#bfd4e8;padding:2.4rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p,footer li{font-size:.87rem;color:#a9c2d8}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#cfe2f2}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#93aec7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:12px;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,50,91,.32);opacity:0;pointer-events:none;
+  transition:opacity .2s ease, transform .2s ease;z-index:80;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 1rem 3rem}
+  .two-col{grid-template-columns:1fr}
+  .aside{position:static}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:768px){
+  .topbar-inner{padding:.6rem .8rem}
+  .nav{width:100%;margin-left:0;display:none;order:3}
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.4rem}
+  .nav a{padding:.6rem .7rem}
+  .nav-toggle{display:block}
+  .logo span{display:none}
+  .cards{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .article{padding:1.2rem}
+  .filter-count{width:100%;margin-left:0}
+}
+@media (max-width:420px){
+  body{font-size:.95rem}
+  .stats-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <div class="topbar-inner">
+    <a class="logo" href="#top" aria-label="yy8848免费影院 首页">
+      <span class="logo-mark" aria-hidden="true">YY</span>
+      yy8848免费影院
+      <span>在线影视免费观看</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="navToggle">导航</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero" class="is-active">首页</a></li>
+        <li><a href="#selection">精选片单</a></li>
+        <li><a href="#library">影片资源</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#ranking">热播榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-grid">
+    <div>
+      <h1>在 <em>yy8848免费影院</em> 找到今晚值得看的电影</h1>
+      <p class="lead">yy8848免费影院面向日常影迷，整理电影、剧集、纪录片与综艺的片单线索与观看信息，围绕在线影视免费观看、高清影片资源解析两条主线，把“找不到片”和“看了不合胃口”的问题一次解决。页面持续更新热播动态、演员阵容与观影提示，让选片这件事变得简单、省时、有依据。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览影片资源</a>
+        <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>1280+</b><span>已整理片目</span></li>
+        <li><b>36</b><span>内容栏目划分</span></li>
+        <li><b>每日</b><span>热播榜单更新</span></li>
+      </ul>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="yy8848免费影院首页展示的电影放映厅与银幕画面" loading="eager" width="900" height="562">
+      <figcaption>夜色中的放映厅——yy8848免费影院用清晰的栏目结构，帮你快速锁定下一部想看的影片。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+
+    <section id="selection" aria-labelledby="sec-selection">
+      <div class="section-head">
+        <span class="kicker">Editor's Pick</span>
+        <h2 id="sec-selection">本周精选片单：题材、情绪与时长一次看清</h2>
+        <p>不同人的观影时间差别很大：有人只有一个午后，有人习惯深夜连看两集。精选片单按情绪与时长分组，标注题材标签与适合的观看场景，方便在 yy8848免费影院 的影片资源里快速做判断。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="深夜城市霓虹下的街道，对应都市悬疑题材影片氛围" loading="lazy" width="700" height="394">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>都市暗线：三集建立悬念的短剧结构</h3>
+            <div class="card-meta"><span>单集约 42 分钟</span><span>· 情绪：紧绷</span></div>
+            <p>以城市夜间巡逻者为视角，案件线索藏在日常对话里。适合喜欢边看边推理的观众，开篇十分钟即给出明确钩子，避免长铺垫带来的疲惫感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="218">♡ 点赞 <span class="like-num">218</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="海边日落与远行船只，对应治愈系公路电影画面" loading="lazy" width="700" height="394">
+            <span class="tag">治愈</span>
+          </figure>
+          <div class="card-body">
+            <h3>北纬线的慢车：一部关于告别的公路电影</h3>
+            <div class="card-meta"><span>片长 108 分钟</span><span>· 情绪：松弛</span></div>
+            <p>公路、慢车与不断更换的同行人，把情绪推向克制的高潮。镜头语言干净，配乐以原声乐器为主，适合周末午后一个人安静观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="176">♡ 点赞 <span class="like-num">176</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="摄影机与胶片器材特写，对应纪录片拍摄现场" loading="lazy" width="700" height="394">
+            <span class="tag">纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>手艺人的一年：纪录片里的时间刻度</h3>
+            <div class="card-meta"><span>共 6 集</span><span>· 情绪：沉静</span></div>
+            <p>跟随六位匠人记录四季变化，从选料到成品完整呈现。解说词克制，节奏舒缓，适合作为晚饭后与家人共看的轻量化选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="143">♡ 点赞 <span class="like-num">143</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="library" aria-labelledby="sec-library">
+      <div class="section-head">
+        <span class="kicker">Film Library</span>
+        <h2 id="sec-library">影片资源检索：按题材标签与关键词实时筛选</h2>
+        <p>下方列表支持关键词搜索与标签筛选两项功能。输入片名片段、导演名字或情绪关键词，结果会即时反馈；点击标签可限定题材范围。每张卡片都保留了点赞与收藏按钮，状态在本次浏览会话内持续可见。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="filmSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="filmSearch" type="search" placeholder="搜索片名、导演或情绪关键词…" autocomplete="off">
+        <div class="chips" id="tagChips" role="group" aria-label="题材标签筛选">
+          <button class="chip is-active" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="电影">电影</button>
+          <button class="chip" type="button" data-tag="剧集">剧集</button>
+          <button class="chip" type="button" data-tag="纪录片">纪录片</button>
+          <button class="chip" type="button" data-tag="动画">动画</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 8 部影片</span>
+      </div>
+
+      <div class="cards" id="filmList">
+        <article class="card" data-type="电影" data-keywords="暗线 悬疑 都市 巡逻 推理">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502139214982-d0ad755818d8?auto=format&fit=crop&w=700&q=70" alt="雨夜城市路口灯光倒影，悬疑电影《都市暗线》场景" loading="lazy" width="700" height="394">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>都市暗线</h3>
+            <div class="card-meta"><span>悬疑 / 城市</span><span>· 104 分钟</span></div>
+            <p>线索密度高，人物动机藏在细节里。第二幕中段转换视角，把观众从旁观者变成共谋者，复盘时会有新的发现。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="264">♡ 点赞 <span class="like-num">264</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="长夜 病房 医疗 群像 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜间医院走廊灯光，医疗群像剧集《长夜未央》画面" loading="lazy" width="700" height="394">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>长夜未央</h3>
+            <div class="card-meta"><span>医疗 / 群像</span><span>· 24 集</span></div>
+            <p>聚焦夜班医护的工作与生活，三条人物线并行推进。台词生活化，情绪处理克制，适合连续追看但不会造成心理负担。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="331">♡ 点赞 <span class="like-num">331</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="手艺 时间 匠人 四季 纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="手工木作工作台上的工具，纪录片《手艺人的一年》画面" loading="lazy" width="700" height="394">
+            <span class="tag">纪录片</span>
+          </figure>
+          <div class="card-body">
+            <h3>手艺人的一年</h3>
+            <div class="card-meta"><span>匠人 / 生活</span><span>· 6 集</span></div>
+            <p>以四季为章节，记录六种传统手艺的完整流程。画面质感突出，适合在 yy8848免费影院 的纪录片栏目里慢慢看完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="188">♡ 点赞 <span class="like-num">188</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-keywords="云上 小屋 奇幻 绘本 家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="云雾缭绕的山间小木屋，动画电影《云上小屋》场景" loading="lazy" width="700" height="394">
+            <span class="tag">动画</span>
+          </figure>
+          <div class="card-body">
+            <h3>云上小屋</h3>
+            <div class="card-meta"><span>奇幻 / 家庭</span><span>· 92 分钟</span></div>
+            <p>绘本式美术风格，讲述搬家男孩与云层居民的故事。配音自然，长度友好，是亲子共看时段里比较稳妥的一部。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="207">♡ 点赞 <span class="like-num">207</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="北纬 慢车 公路 告别 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="沙漠公路尽头的地平线，公路电影《北纬线的慢车》画面" loading="lazy" width="700" height="394">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>北纬线的慢车</h3>
+            <div class="card-meta"><span>公路 / 治愈</span><span>· 108 分钟</span></div>
+            <p>长镜头与旅途段落交替，把告别拍得平静。配乐使用大量现场收音，画面留白足够，看完之后适合留一段时间消化。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="249">♡ 点赞 <span class="like-num">249</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="潮汐 港口 家族 年代 群像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="港口海面与停泊渔船，年代剧集《潮汐之间》画面" loading="lazy" width="700" height="394">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>潮汐之间</h3>
+            <div class="card-meta"><span>年代 / 家族</span><span>· 32 集</span></div>
+            <p>以港口家族三代人的迁徙为线索，年代感通过道具与口音细节建立。人物关系复杂但开场有清晰提示，不必反复回看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="295">♡ 点赞 <span class="like-num">295</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="山野 星空 天文 自然 纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=70" alt="山顶星空与银河，自然纪录片《山野星空笔记》画面" loading="lazy" width="700" height="394">
+            <span class="tag">纪录片</span>
+          </figure>
+          <div class="card-body">
+            <h3>山野星空笔记</h3>
+            <div class="card-meta"><span>自然 / 天文</span><span>· 5 集</span></div>
+            <p>跟随天文爱好者记录不同海拔的星空，附带区域与季节说明。适合作为入门科普，也可以直接当作视觉放松内容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="172">♡ 点赞 <span class="like-num">172</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="旧唱片 音乐 录音室 青春 友情">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=700&q=70" alt="唱片店内的黑胶唱片架，音乐电影《旧唱片的夏天》画面" loading="lazy" width="700" height="394">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>旧唱片的夏天</h3>
+            <div class="card-meta"><span>音乐 / 青春</span><span>· 117 分钟</span></div>
+            <p>围绕一支校园乐队与一间即将关门的唱片店展开。歌曲原创且与情节贴合，结尾的现场演出段落处理得干净有力。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-base="223">♡ 点赞 <span class="like-num">223</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的影片。可以换一个关键词，或点击“全部”重新查看完整列表。</p>
+    </section>
+
+    <section id="ranking" aria-labelledby="sec-ranking">
+      <div class="section-head">
+        <span class="kicker">Hot Ranking</span>
+        <h2 id="sec-ranking">热播榜单与数据一览</h2>
+        <p>榜单依据站内检索热度、收藏意愿与评论讨论量综合排序，每周校准一次。以下数据用于呈现 yy8848免费影院 的资源结构与内容分布，帮助判断当下观众的观看偏好。</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat"><b>1280+</b><span>已整理影片资源</span></div>
+        <div class="stat"><b>36</b><span>题材与情绪标签</span></div>
+        <div class="stat"><b>9.4万</b><span>本月检索次数</span></div>
+        <div class="stat"><b>每周</b><span>榜单校准频次</span></div>
+      </div>
+
+      <div class="two-col" style="margin-top:1.6rem">
+        <div class="article">
+          <h3>榜单观察：三种稳定增长的类型</h3>
+          <p>从近三个月的检索走向看，观众的选择出现明显分层。第一类是强反转的都市悬疑，观众更在意节奏密度，愿意为每集结尾的钩子继续追看；第二类是纪录片与自然题材，时长灵活，适合碎片时间观看，在晚间时段检索量集中；第三类是家庭共看向动画，搜索时间集中在周末午后。</p>
+          <p>值得注意的是，观众对“情绪标签”的依赖正在提高。搜索“治愈”“松弛”这类词的比例，已经接近搜索具体片名的比例。这意味着选片逻辑正在从“我知道要看什么”转向“我知道今晚想看什么样的状态”。yy8848免费影院 因此在列表结构中保留情绪关键词，并让每张卡片都标注情绪与时长，减少试错成本。</p>
+          <h3>内容结构如何影响观看体验</h3>
+          <p>一部影片进入列表之前，会经过三层整理：题材归类、情绪标注、时长与集数确认。这样做的意义在于，观众不用逐条点开就能排除掉一半不合适的选项。完整的高清影片资源解析还包含导演与主创信息，方便延伸到同类作品。</p>
+          <blockquote>选片的成本往往不在于“找不到”，而在于“信息不够”。把时长、情绪和题材放在同一视野内，决策速度会明显加快。</blockquote>
+          <h3>观众评论里最常出现的三类需求</h3>
+          <ul>
+            <li>希望知道是否需要提前了解前作背景，剧集与系列片尤其明显；</li>
+            <li>希望标注是否有强刺激画面，便于家庭共看时参考；</li>
+            <li>希望榜单能区分“一集试水”与“整季追完”的不同推荐路径。</li>
+          </ul>
+          <p>这些需求已经反映在片单的呈现方式中：系列作品会注明承接关系，情绪强度通过标签提示，榜单则分设短片、单集与整季三个入口。</p>
+        </div>
+        <aside class="aside" aria-label="本周热播排行">
+          <h3>本周热播 Top 5</h3>
+          <ol class="rank">
+            <li><span class="no">1</span><div><a href="#library">长夜未央</a><small>医疗群像 · 24 集 · 讨论量增长明显</small></div></li>
+            <li><span class="no">2</span><div><a href="#library">都市暗线</a><small>都市悬疑 · 104 分钟 · 收藏意愿高</small></div></li>
+            <li><span class="no">3</span><div><a href="#library">潮汐之间</a><small>年代家族 · 32 集 · 中段口碑走高</small></div></li>
+            <li><span class="no">4</span><div><a href="#library">北纬线的慢车</a><small>公路治愈 · 108 分钟 · 周末检索集中</small></div></li>
+            <li><span class="no">5</span><div><a href="#library">旧唱片的夏天</a><small>音乐青春 · 117 分钟 · 配乐讨论活跃</small></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section id="guide" aria-labelledby="sec-guide">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="sec-guide">观影指南：从选片到看完，少走弯路的四个步骤</h2>
+        <p>面对数量众多的资源，真正耗时间的往往不是观看本身，而是反复切换与犹豫。以下四步是 yy8848免费影院 建议的选片流程，适合大多数普通观众。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="影院座椅与银幕的俯视角度，对应观影前选片步骤" loading="lazy" width="700" height="394">
+            <span class="tag">第一步</span>
+          </figure>
+          <div class="card-body">
+            <h3>先定时间，再定类型</h3>
+            <p>先看自己有多少空档：四十分钟以内优先短剧与纪录片单集，两小时左右再考虑电影。时长先过关，后续效率会高很多，也避免看到一半被迫中断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="观众在暗光环境中观看屏幕的画面，对应观影情绪匹配" loading="lazy" width="700" height="394">
+            <span class="tag">第二步</span>
+          </figure>
+          <div class="card-body">
+            <h3>用情绪标签确认状态</h3>
+            <p>想被剧情抓住，选悬疑与推理；想放松，选治愈与音乐；想要陪伴感，选群像与家庭题材。情绪匹配比题材匹配更容易带来满足感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1594908900066-3f47337549d8?auto=format&fit=crop&w=700&q=70" alt="手持爆米花与饮料在座位上的观影场景，对应观看准备" loading="lazy" width="700" height="394">
+            <span class="tag">第三步</span>
+          </figure>
+          <div class="card-body">
+            <h3>确认细节再开始播放</h3>
+            <p>系列作品先确认是否需要前作背景；家庭共看先确认是否有强刺激画面；外语片确认字幕版本。开场前的三十秒核对，能省下中途退出的时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=700&q=70" alt="打开笔记本记录观影片单的手部特写，对应观后整理" loading="lazy" width="700" height="394">
+            <span class="tag">第四步</span>
+          </figure>
+          <div class="card-body">
+            <h3>观后记录，建立个人片单</h3>
+            <p>用完播标记自己的真实偏好，比一开始就列长清单更有效。三到五部之后，就能归纳出自己在意的是节奏、画面还是人物关系，选片准确度会随之提高。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="sec-faq">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="sec-faq">常见问题解答</h2>
+        <p>整理自观众在 yy8848免费影院 检索与浏览时最常提出的疑问，点击任意条目即可展开查看。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>yy8848免费影院 的片单多久更新一次？</summary>
+          <p>精选片单每周调整一次，热播榜单单周更新并做数据核对。影片资源条目在标注信息变更时会单独修订，例如集数、时长或主创信息的更正。</p>
+        </details>
+        <details>
+          <summary>为什么同一部影片会有不同的情绪标签？</summary>
+          <p>情绪标签描述的是观众常见的观看状态，而非影片的唯一属性。例如一部公路电影既可以标注“松弛”，也可能因为告别主题被标注“克制”，两种视角对应不同的观看需求。</p>
+        </details>
+        <details>
+          <summary>搜索框可以支持哪些关键词？</summary>
+          <p>支持片名片段、导演与主创姓名、题材词以及情绪词。输入时无需完整名称，部分匹配即可筛选；与标签筛选组合使用时，结果会同时满足两个条件。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏的数据会保留吗？</summary>
+          <p>页面内点赞数字会即时变化并保存在当前浏览会话中，收藏状态以按钮样式体现。刷新页面后回到初始状态，便于随时重新整理自己的片单。</p>
+        </details>
+        <details>
+          <summary>纪录片与动画适合儿童观看吗？</summary>
+          <p>自然类纪录片与家庭向动画通常节奏温和，但仍建议家长先了解内容概要。剧本涉及较复杂人物关系的作品，会在卡片中给出时长与题材提示作为参考。</p>
+        </details>
+        <details>
+          <summary>如何反馈影片信息有误？</summary>
+          <p>可通过页脚的联系邮箱提交更正说明，写明影片名称与具体字段。收到后会核对原始信息并更新对应条目，避免同类错误反复出现。</p>
+        </details>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>yy8848免费影院</h3>
+        <p>面向日常影迷的影视信息与选片参考站点，提供在线影视免费观看相关的片单整理、高清影片资源解析与热播动态，帮助观众用更短的时间找到合适的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#selection">精选片单</a></li>
+          <li><a href="#library">影片资源</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#ranking">热播榜单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#library">电影与剧集检索</a></li>
+          <li><a href="#library">纪录片与自然题材</a></li>
+          <li><a href="#guide">家庭共看建议</a></li>
+          <li><a href="#ranking">周榜数据观察</a></li>
+          <li><a href="#faq">影片信息更正</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yy8848免费影院 · 在线影视免费观看与高清影片资源解析</span>
+      <span>内容仅作观影信息整理与参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://yy8848.example/#website",
+      "name":"yy8848免费影院",
+      "url":"https://yy8848.example/",
+      "description":"yy8848免费影院提供在线影视免费观看与高清影片资源解析，整理电影、剧集与纪录片片单。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://yy8848.example/#library?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://yy8848.example/#organization",
+      "name":"yy8848免费影院",
+      "url":"https://yy8848.example/",
+      "description":"面向影迷的影视片单整理与观看信息参考站点。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('is-show');
+    }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('filmSearch');
+  var chips = document.querySelectorAll('#tagChips .chip');
+  var cards = document.querySelectorAll('#filmList .card');
+  var countEl = document.getElementById('filterCount');
+  var emptyEl = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === 'all') || (type === activeTag);
+      var textOk = (!q) || keys.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 部影片';
+    emptyEl.classList.toggle('is-show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#filmList .card, #selection .card').forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('is-liked');
+        var num = base + (liked ? 1 : 0);
+        if(numEl) numEl.textContent = num;
+        likeBtn.innerHTML = (liked ? '♥ 已赞' : '♡ 点赞') + ' <span class="like-num">' + num + '</span>';
+        base = base;
+        showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('is-saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，可在本次浏览中查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['hero','selection','library','guide','ranking','faq'];
+  var navLinks = document.querySelectorAll('#primary-nav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
